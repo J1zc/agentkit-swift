@@ -1,322 +1,1444 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "%@ lines added" : {},
-    "%@ lines added, %@ removed" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$@ lines added, %2$@ removed"
+  "sourceLanguage": "en",
+  "strings": {
+    "%@ lines added": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 行已添加"
           }
         }
       }
     },
-    "%@ · %@ tokens · %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$@ · %2$@ tokens · %3$@"
+    "%@ lines added, %@ removed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ lines added, %2$@ removed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新增 %@ 行，移除 %@ 行"
           }
         }
       }
     },
-    "%@…" : {},
-    "%lld lines added" : {
-      "localizations" : {
-        "en" : {
-          "variations" : {
-            "plural" : {
-              "one" : {
-                "stringUnit" : {
-                  "state" : "translated",
-                  "value" : "%lld line added"
+    "%@ · %@ tokens · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ · %2$@ tokens · %3$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %@ 个 token · %@"
+          }
+        }
+      }
+    },
+    "%@…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@…"
+          }
+        }
+      }
+    },
+    "%lld lines added": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld line added"
                 }
               },
-              "other" : {
-                "stringUnit" : {
-                  "state" : "translated",
-                  "value" : "%lld lines added"
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld lines added"
                 }
               }
             }
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 行已添加"
+          }
         }
       }
     },
-    "%lld lines added, %@ removed" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%#@count@ added, %2$@ removed"
+    "%lld lines added, %@ removed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%#@count@ added, %2$@ removed"
           },
-          "substitutions" : {
-            "count" : {
-              "argNum" : 1,
-              "formatSpecifier" : "lld",
-              "variations" : {
-                "plural" : {
-                  "one" : {
-                    "stringUnit" : {
-                      "state" : "translated",
-                      "value" : "%arg line"
+          "substitutions": {
+            "count": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg line"
                     }
                   },
-                  "other" : {
-                    "stringUnit" : {
-                      "state" : "translated",
-                      "value" : "%arg lines"
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg lines"
                     }
                   }
                 }
               }
             }
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新增 %lld 行，移除 %@ 行"
+          }
         }
       }
     },
-    "%lld more" : {},
-    "%lld questions answered" : {
-      "localizations" : {
-        "en" : {
-          "variations" : {
-            "plural" : {
-              "one" : {
-                "stringUnit" : {
-                  "state" : "translated",
-                  "value" : "%lld question answered"
+    "%lld more": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还有 %lld 个"
+          }
+        }
+      }
+    },
+    "%lld questions answered": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld question answered"
                 }
               },
-              "other" : {
-                "stringUnit" : {
-                  "state" : "translated",
-                  "value" : "%lld questions answered"
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld questions answered"
                 }
               }
             }
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已回答 %lld 个问题"
+          }
         }
       }
     },
-    "%lld requests" : {
-      "localizations" : {
-        "en" : {
-          "variations" : {
-            "plural" : {
-              "one" : {
-                "stringUnit" : {
-                  "state" : "translated",
-                  "value" : "%lld request"
+    "%lld requests": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld request"
                 }
               },
-              "other" : {
-                "stringUnit" : {
-                  "state" : "translated",
-                  "value" : "%lld requests"
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld requests"
                 }
               }
             }
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个请求"
+          }
         }
       }
     },
-    "Add a provider's API key in Settings, then its models appear here." : {},
-    "Add an API key" : {},
-    "Add to request" : {},
-    "Add to this request" : {},
-    "Agent" : {},
-    "Agent Settings" : {},
-    "Agent changes undone. The files the agent can change are back to how they were before the last request." : {},
-    "Agent reply" : {},
-    "Allow" : {},
-    "Allow network access?" : {},
-    "Ask for Changes" : {},
-    "Ask for a change" : {},
-    "Asks the agent to fix the selected problems" : {},
-    "Attach" : {},
-    "Build failed · %lld errors" : {
-      "localizations" : {
-        "en" : {
-          "variations" : {
-            "plural" : {
-              "one" : {
-                "stringUnit" : {
-                  "state" : "translated",
-                  "value" : "Build failed · %lld error"
+    "Add a provider's API key in Settings, then its models appear here.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在“设置”里添加提供商的 API 密钥，其模型就会出现在这里。"
+          }
+        }
+      }
+    },
+    "Add an API key": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加 API 密钥"
+          }
+        }
+      }
+    },
+    "Add to request": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加到请求"
+          }
+        }
+      }
+    },
+    "Add to this request": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加到此请求"
+          }
+        }
+      }
+    },
+    "Agent": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "智能体"
+          }
+        }
+      }
+    },
+    "Agent Settings": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "智能体设置"
+          }
+        }
+      }
+    },
+    "Agent changes undone. The files the agent can change are back to how they were before the last request.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已撤销智能体的更改。智能体能改的文件已恢复到上次请求之前。"
+          }
+        }
+      }
+    },
+    "Agent reply": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "智能体回复"
+          }
+        }
+      }
+    },
+    "Allow": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允许"
+          }
+        }
+      }
+    },
+    "Allow network access?": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允许网络访问？"
+          }
+        }
+      }
+    },
+    "Ask for Changes": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请求修改"
+          }
+        }
+      }
+    },
+    "Ask for a change": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请求更改"
+          }
+        }
+      }
+    },
+    "Asks the agent to fix the selected problems": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "让智能体修复所选问题"
+          }
+        }
+      }
+    },
+    "Attach": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "附件"
+          }
+        }
+      }
+    },
+    "Build failed · %lld errors": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Build failed · %lld error"
                 }
               },
-              "other" : {
-                "stringUnit" : {
-                  "state" : "translated",
-                  "value" : "Build failed · %lld errors"
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Build failed · %lld errors"
                 }
               }
             }
           }
-        }
-      }
-    },
-    "Can't Continue This Chat" : {},
-    "Cancel" : {},
-    "Cancel Request" : {},
-    "Changed %@" : {},
-    "Chats" : {},
-    "Chats you start in this project are kept here." : {},
-    "Choose a model" : {},
-    "Close" : {},
-    "Continue" : {},
-    "Copy Details" : {},
-    "Couldn't attach the files: %@" : {},
-    "Couldn't save the chat: %@" : {},
-    "Current" : {},
-    "Delete" : {},
-    "Delete Chat" : {},
-    "Delete This Chat?" : {},
-    "Don't Allow" : {},
-    "Done" : {},
-    "Double tap to include in Fix these" : {},
-    "Double tap to leave out of Fix these" : {},
-    "Earlier" : {},
-    "Editing a file" : {},
-    "Error: %@" : {},
-    "Error: %@, %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Error: %1$@, %2$@"
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "构建失败 · %lld 个错误"
           }
         }
       }
     },
-    "Files" : {},
-    "Finishing" : {},
-    "Fix these" : {},
-    "Fix these (%lld)" : {},
-    "Fix: %@" : {},
-    "Has a fresh reviewer check this request's changes for bugs" : {},
-    "Hides the changed lines" : {},
-    "Hides the errors" : {},
-    "High" : {},
-    "Interrupted" : {},
-    "It's %@ tokens, and each request sends all of it again. A new chat is faster and cheaper; your files stay as they are." : {},
-    "Its conversation and undo history are removed. Your files stay as they are." : {},
-    "Jump to Latest" : {},
-    "Low" : {},
-    "Medium" : {},
-    "Model" : {},
-    "Model: %@" : {},
-    "More" : {},
-    "New Chat" : {},
-    "No Chats Yet" : {},
-    "No Models Yet" : {},
-    "No model is set for this chat." : {},
-    "No problems found" : {},
-    "Not selected" : {},
-    "On your local network" : {},
-    "Opens the chat" : {},
-    "Opens the model list. The choice applies to this chat only." : {},
-    "Or type your own" : {},
-    "Paste Image" : {},
-    "Photos" : {},
-    "Reading the changes with fresh eyes…" : {},
-    "Remove" : {},
-    "Remove %@" : {},
-    "Remove queued message" : {},
-    "Rename" : {},
-    "Rename Chat" : {},
-    "Request %@ · %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Request %1$@ · %2$@"
+    "Can't Continue This Chat": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法继续此对话"
           }
         }
       }
     },
-    "Request %@ · Now" : {},
-    "Resume" : {},
-    "Resumes this request from where it stopped" : {},
-    "Retry" : {},
-    "Review" : {},
-    "Review again" : {},
-    "Reviewing…" : {},
-    "Save" : {},
-    "Screenshot %@ of %@ from %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Screenshot %1$@ of %2$@ from %3$@"
+    "Cancel": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
           }
         }
       }
     },
-    "Screenshot %@ of %@ from run %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Screenshot %1$@ of %2$@ from run %3$@"
+    "Cancel Request": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消请求"
           }
         }
       }
     },
-    "Screenshot from %@" : {},
-    "Screenshot from run %@" : {},
-    "Screenshot unavailable" : {},
-    "Search models" : {},
-    "Selected" : {},
-    "Send" : {},
-    "Sends at the next step" : {},
-    "Shows the changed lines" : {},
-    "Shows the errors" : {},
-    "Shows what the agent saw" : {},
-    "Start a New Chat?" : {},
-    "Start a new chat to attach files." : {},
-    "Starting" : {},
-    "Stop" : {},
-    "The agent reads this project, edits its files, builds it on this iPhone and fixes compile errors." : {},
-    "The agent reads this project, edits its files, builds it on this iPhone and fixes compile errors. You can undo each request." : {},
-    "The app closed before this request finished. Continue where it stopped, or type a new message to start over." : {},
-    "The file is no longer on this device." : {},
-    "The files the agent can change go back to how they were before the last request. Edits you made to them by hand since then, including changes made in other chats, are lost too." : {},
-    "This chat is getting long" : {},
-    "This chat is kept in Chats, so you can reopen it and keep going. Your files stay as they are." : {},
-    "Title" : {},
-    "Turn %@" : {},
-    "Turn %@, %@ elapsed" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Turn %1$@, %2$@ elapsed"
+    "Changed %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已更改 %@"
           }
         }
       }
     },
-    "Turn %@, %@ elapsed, about %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Turn %1$@, %2$@ elapsed, about %3$@"
+    "Chats": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "对话"
           }
         }
       }
     },
-    "Undo Agent Changes" : {},
-    "Undo Agent Changes?" : {},
-    "Undo Changes" : {},
-    "What the agent saw" : {},
-    "Writing a file" : {},
-    "You asked: %@" : {},
-    "Your answer" : {},
-    "Your unsaved edits couldn't be saved, so nothing was undone. Fix the problem shown in the editor and try again." : {},
-    "→ Fixed" : {}
+    "Chats you start in this project are kept here.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你在此项目中开始的对话会保存在这里。"
+          }
+        }
+      }
+    },
+    "Choose a model": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择模型"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "继续"
+          }
+        }
+      }
+    },
+    "Copy Details": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拷贝详情"
+          }
+        }
+      }
+    },
+    "Couldn't attach the files: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法附加文件：%@"
+          }
+        }
+      }
+    },
+    "Couldn't save the chat: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法保存对话：%@"
+          }
+        }
+      }
+    },
+    "Current": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除"
+          }
+        }
+      }
+    },
+    "Delete Chat": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除对话"
+          }
+        }
+      }
+    },
+    "Delete This Chat?": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除此对话？"
+          }
+        }
+      }
+    },
+    "Don't Allow": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不允许"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成"
+          }
+        }
+      }
+    },
+    "Double tap to include in Fix these": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "轻点两下，加入“修复这些”"
+          }
+        }
+      }
+    },
+    "Double tap to leave out of Fix these": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连按两次以从“修复这些”中排除"
+          }
+        }
+      }
+    },
+    "Earlier": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更早"
+          }
+        }
+      }
+    },
+    "Editing a file": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在编辑文件"
+          }
+        }
+      }
+    },
+    "Error: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "错误：%@"
+          }
+        }
+      }
+    },
+    "Error: %@, %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Error: %1$@, %2$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "错误：%@，%@"
+          }
+        }
+      }
+    },
+    "Files": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文件"
+          }
+        }
+      }
+    },
+    "Finishing": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在完成"
+          }
+        }
+      }
+    },
+    "Fix these": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修复这些问题"
+          }
+        }
+      }
+    },
+    "Fix these (%lld)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修复这些（%lld）"
+          }
+        }
+      }
+    },
+    "Fix: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修复：%@"
+          }
+        }
+      }
+    },
+    "Has a fresh reviewer check this request's changes for bugs": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "让一位全新的审查者检查此请求的更改是否有 bug"
+          }
+        }
+      }
+    },
+    "Hides the changed lines": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "隐藏已更改的行"
+          }
+        }
+      }
+    },
+    "Hides the errors": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "隐藏错误"
+          }
+        }
+      }
+    },
+    "High": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高"
+          }
+        }
+      }
+    },
+    "Interrupted": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已中断"
+          }
+        }
+      }
+    },
+    "It's %@ tokens, and each request sends all of it again. A new chat is faster and cheaper; your files stay as they are.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "它有 %@ 个 token，每次请求都会全部重新发送。新对话更快、更便宜；你的文件保持不变。"
+          }
+        }
+      }
+    },
+    "Its conversation and undo history are removed. Your files stay as they are.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "其对话和撤销历史将被移除。你的文件保持不变。"
+          }
+        }
+      }
+    },
+    "Jump to Latest": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "跳到最新"
+          }
+        }
+      }
+    },
+    "Low": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "低"
+          }
+        }
+      }
+    },
+    "Medium": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中"
+          }
+        }
+      }
+    },
+    "Model": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模型"
+          }
+        }
+      }
+    },
+    "Model: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模型：%@"
+          }
+        }
+      }
+    },
+    "More": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更多"
+          }
+        }
+      }
+    },
+    "New Chat": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新对话"
+          }
+        }
+      }
+    },
+    "No Chats Yet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无对话"
+          }
+        }
+      }
+    },
+    "No Models Yet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无模型"
+          }
+        }
+      }
+    },
+    "No model is set for this chat.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这个对话没有设置模型。"
+          }
+        }
+      }
+    },
+    "No problems found": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未发现问题"
+          }
+        }
+      }
+    },
+    "Not selected": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未选择"
+          }
+        }
+      }
+    },
+    "On your local network": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在你的本地网络上"
+          }
+        }
+      }
+    },
+    "Opens the chat": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开对话"
+          }
+        }
+      }
+    },
+    "Opens the model list. The choice applies to this chat only.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开模型列表。选择只适用于这个对话。"
+          }
+        }
+      }
+    },
+    "Or type your own": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "或输入你自己的"
+          }
+        }
+      }
+    },
+    "Paste Image": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "粘贴图片"
+          }
+        }
+      }
+    },
+    "Photos": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "照片"
+          }
+        }
+      }
+    },
+    "Reading the changes with fresh eyes…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在以全新视角阅读更改…"
+          }
+        }
+      }
+    },
+    "Remove": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除"
+          }
+        }
+      }
+    },
+    "Remove %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除 %@"
+          }
+        }
+      }
+    },
+    "Remove queued message": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除排队的消息"
+          }
+        }
+      }
+    },
+    "Rename": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重命名"
+          }
+        }
+      }
+    },
+    "Rename Chat": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重命名对话"
+          }
+        }
+      }
+    },
+    "Request %@ · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Request %1$@ · %2$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请求 %@ · %@"
+          }
+        }
+      }
+    },
+    "Request %@ · Now": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请求 %@ · 现在"
+          }
+        }
+      }
+    },
+    "Resume": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "继续"
+          }
+        }
+      }
+    },
+    "Resumes this request from where it stopped": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从停止处恢复此请求"
+          }
+        }
+      }
+    },
+    "Retry": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重试"
+          }
+        }
+      }
+    },
+    "Review": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "审查"
+          }
+        }
+      }
+    },
+    "Review again": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再次查看"
+          }
+        }
+      }
+    },
+    "Reviewing…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在审查…"
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存"
+          }
+        }
+      }
+    },
+    "Screenshot %@ of %@ from %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Screenshot %1$@ of %2$@ from %3$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "截图 %@ / %@，来自 %@"
+          }
+        }
+      }
+    },
+    "Screenshot %@ of %@ from run %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Screenshot %1$@ of %2$@ from run %3$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运行 %@ 的第 %@ 张截图，共 %@ 张"
+          }
+        }
+      }
+    },
+    "Screenshot from %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "来自 %@ 的截图"
+          }
+        }
+      }
+    },
+    "Screenshot from run %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运行 %@ 的截图"
+          }
+        }
+      }
+    },
+    "Screenshot unavailable": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "截图不可用"
+          }
+        }
+      }
+    },
+    "Search models": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索模型"
+          }
+        }
+      }
+    },
+    "Selected": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已选择"
+          }
+        }
+      }
+    },
+    "Send": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发送"
+          }
+        }
+      }
+    },
+    "Sends at the next step": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在下一步发送"
+          }
+        }
+      }
+    },
+    "Shows the changed lines": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "显示已更改的行"
+          }
+        }
+      }
+    },
+    "Shows the errors": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "显示错误"
+          }
+        }
+      }
+    },
+    "Shows what the agent saw": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "显示智能体所见内容"
+          }
+        }
+      }
+    },
+    "Start a New Chat?": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开始新对话？"
+          }
+        }
+      }
+    },
+    "Start a new chat to attach files.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新建对话以附加文件。"
+          }
+        }
+      }
+    },
+    "Starting": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在开始"
+          }
+        }
+      }
+    },
+    "Stop": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止"
+          }
+        }
+      }
+    },
+    "The agent reads this project, edits its files, builds it on this iPhone and fixes compile errors.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "智能体读取这个项目、编辑它的文件、在这台 iPhone 上构建它并修复编译错误。"
+          }
+        }
+      }
+    },
+    "The agent reads this project, edits its files, builds it on this iPhone and fixes compile errors. You can undo each request.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "智能体读取此项目、编辑其文件、在此 iPhone 上构建并修复编译错误。每个请求都可以撤销。"
+          }
+        }
+      }
+    },
+    "The app closed before this request finished. Continue where it stopped, or type a new message to start over.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此请求完成前 App 已关闭。从停止处继续，或输入新消息重新开始。"
+          }
+        }
+      }
+    },
+    "The file is no longer on this device.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文件已不在这台设备上。"
+          }
+        }
+      }
+    },
+    "The files the agent can change go back to how they were before the last request. Edits you made to them by hand since then, including changes made in other chats, are lost too.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "智能体可更改的文件将恢复到上一个请求之前的状态。此后你手动对它们做的编辑（包括在其他对话中的更改）也会丢失。"
+          }
+        }
+      }
+    },
+    "This chat is getting long": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这个对话变长了"
+          }
+        }
+      }
+    },
+    "This chat is kept in Chats, so you can reopen it and keep going. Your files stay as they are.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此对话保存在“对话”中，你可以重新打开并继续。你的文件保持不变。"
+          }
+        }
+      }
+    },
+    "Title": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "标题"
+          }
+        }
+      }
+    },
+    "Turn %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 %@ 轮"
+          }
+        }
+      }
+    },
+    "Turn %@, %@ elapsed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Turn %1$@, %2$@ elapsed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 %@ 轮，已用 %@"
+          }
+        }
+      }
+    },
+    "Turn %@, %@ elapsed, about %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Turn %1$@, %2$@ elapsed, about %3$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 %@ 轮，已用 %@，约 %@"
+          }
+        }
+      }
+    },
+    "Undo Agent Changes": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "撤销智能体更改"
+          }
+        }
+      }
+    },
+    "Undo Agent Changes?": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "撤销智能体更改？"
+          }
+        }
+      }
+    },
+    "Undo Changes": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "撤销更改"
+          }
+        }
+      }
+    },
+    "What the agent saw": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "智能体所见内容"
+          }
+        }
+      }
+    },
+    "Writing a file": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在写入文件"
+          }
+        }
+      }
+    },
+    "You asked: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你问道：%@"
+          }
+        }
+      }
+    },
+    "Your answer": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的回答"
+          }
+        }
+      }
+    },
+    "Your unsaved edits couldn't be saved, so nothing was undone. Fix the problem shown in the editor and try again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的未保存编辑无法保存，所以没有撤销任何内容。请先修复编辑器里显示的问题，再重试。"
+          }
+        }
+      }
+    },
+    "→ Fixed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "→ 已修复"
+          }
+        }
+      }
+    }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }
